@@ -1,0 +1,18 @@
+{
+  "best_model_name": "Linear Regression",
+  "best_model_mae": 406771.1943177095,
+  "best_model_rmse": 529878.4732120358,
+  "best_model_r2": 0.8274276687960658,
+  "top_features": [
+    "bedrooms",
+    "bathrooms",
+    "parking",
+    "land_size",
+    "distance_to_cbd",
+    "schools_nearby",
+    "public_transport_score",
+    "property_age",
+    "year_built",
+    "total_rooms"
+  ]
+}

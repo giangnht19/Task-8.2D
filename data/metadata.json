@@ -1,0 +1,38 @@
+{
+  "collection_date": "2025-09-15T17:56:15.878921",
+  "total_properties": 180,
+  "suburbs": [
+    "Toorak",
+    "Carlton",
+    "Brighton"
+  ],
+  "property_types": [
+    "House",
+    "Unit",
+    "Apartment",
+    "Townhouse"
+  ],
+  "price_range": {
+    "min": 700230.0,
+    "max": 5838272.0,
+    "mean": 2707119.061111111
+  },
+  "features": [
+    "suburb",
+    "property_type",
+    "bedrooms",
+    "bathrooms",
+    "parking",
+    "land_size",
+    "price",
+    "sale_date",
+    "year_built",
+    "has_pool",
+    "has_garage",
+    "has_garden",
+    "distance_to_cbd",
+    "schools_nearby",
+    "public_transport_score",
+    "property_age"
+  ]
+}

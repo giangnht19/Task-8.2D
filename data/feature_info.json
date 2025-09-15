@@ -1,0 +1,51 @@
+{
+  "numerical_features": [
+    "bedrooms",
+    "bathrooms",
+    "parking",
+    "land_size",
+    "distance_to_cbd",
+    "schools_nearby",
+    "public_transport_score",
+    "property_age",
+    "year_built",
+    "total_rooms"
+  ],
+  "categorical_features": [
+    "suburb_Brighton",
+    "suburb_Carlton",
+    "suburb_Toorak",
+    "property_type_Apartment",
+    "property_type_House",
+    "property_type_Townhouse",
+    "property_type_Unit",
+    "property_age_category_New",
+    "property_age_category_Modern",
+    "property_age_category_Established",
+    "property_age_category_Old"
+  ],
+  "all_features": [
+    "bedrooms",
+    "bathrooms",
+    "parking",
+    "land_size",
+    "distance_to_cbd",
+    "schools_nearby",
+    "public_transport_score",
+    "property_age",
+    "year_built",
+    "total_rooms",
+    "suburb_Brighton",
+    "suburb_Carlton",
+    "suburb_Toorak",
+    "property_type_Apartment",
+    "property_type_House",
+    "property_type_Townhouse",
+    "property_type_Unit",
+    "property_age_category_New",
+    "property_age_category_Modern",
+    "property_age_category_Established",
+    "property_age_category_Old"
+  ],
+  "target": "price"
+}
